@@ -1,0 +1,6 @@
+@VoNgocBao_2123110489_HostAddress = http://localhost:5163
+
+GET {{VoNgocBao_2123110489_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
